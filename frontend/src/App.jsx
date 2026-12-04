@@ -8,6 +8,7 @@ import 水位钉 from "./pages/水位钉.jsx";
 import 溢弃策 from "./pages/溢弃策.jsx";
 import 补传轨 from "./pages/补传轨.jsx";
 import 缓核对 from "./pages/缓核对.jsx";
+import 互斥闸 from "./pages/互斥闸.jsx";
 
 const 链 = [
   ["/", "缓情屏"],
@@ -17,6 +18,7 @@ const 链 = [
   ["/水位钉", "水位钉"],
   ["/溢弃策", "溢弃策"],
   ["/补传轨", "补传轨"],
+  ["/互斥闸", "双环互斥"],
   ["/缓核对", "缓核对"],
 ];
 
@@ -39,7 +41,7 @@ export default function App() {
       </header>
       <section className="英雄">
         <h1>边缓</h1>
-        <p>上行帧进缓环；水位钉确认；满环按溢策；补传窗冲云落；缓核对同票。</p>
+        <p>上行帧进缓环；水位钉确认；满环按溢策；补传窗冲云落；双环互斥闸钉死同节点一活环；缓核对四字段同票。</p>
       </section>
       <main className="主">
         <Routes>
@@ -50,6 +52,7 @@ export default function App() {
           <Route path="/水位钉" element={<水位钉 />} />
           <Route path="/溢弃策" element={<溢弃策 />} />
           <Route path="/补传轨" element={<补传轨 />} />
+          <Route path="/互斥闸" element={<互斥闸 />} />
           <Route path="/缓核对" element={<缓核对 />} />
         </Routes>
       </main>
